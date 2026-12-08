@@ -1,0 +1,66 @@
+/* intro */
+#sign-stage{z-index:4;pointer-events:none}
+#sig path.glow{fill:none;stroke:#ffcf80;stroke-width:12;stroke-linecap:round;filter:blur(5px)}
+.welcome-sig{aspect-ratio:662/328}
+
+/* V4: liquid glass nav extras */
+.glass-nav::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:-1;
+  background:radial-gradient(120px 70px at var(--nx,50%) var(--ny,0%),rgba(255,255,255,.7),transparent 70%),linear-gradient(100deg,transparent 30%,rgba(255,255,255,.35) 48%,transparent 66%) no-repeat;background-size:100% 100%,260% 100%;
+  opacity:.55}
+.glass-nav{border-color:rgba(255,255,255,.7);box-shadow:inset 0 1.5px 0 rgba(255,255,255,1),inset 0 -2px 0 rgba(255,255,255,.4),inset 0 0 0 1px rgba(150,220,255,.18),inset 14px 0 24px -16px rgba(255,255,255,.9),inset -14px 0 24px -16px rgba(255,255,255,.9),0 26px 50px -20px rgba(20,16,6,.5),0 3px 8px -2px rgba(20,16,6,.2)}
+.nav-links a,.brand,.soc-btn{will-change:transform}
+/* signing pen */
+#sig .nib{fill:#C9921F;filter:drop-shadow(0 0 8px #ffcf80)}
+/* square about photo */
+.about-photo .frame{aspect-ratio:1/1}
+.about-photo img{object-position:50% 30%}
+/* technical skills: one group, one card at a time */
+.tech-grid.deck{display:grid;grid-template-columns:minmax(0,760px);justify-content:center;align-items:stretch;padding-top:60px}
+.tech-grid.deck .tcard{grid-area:1/1;min-height:min(420px,66svh);display:flex;flex-direction:column;justify-content:center;background-color:var(--card)}
+/* soft skills: full cards that rise from flat */
+.stairs.deck{display:block;position:relative;height:min(520px,72svh);perspective:1400px}
+.stairs.deck .scard{position:absolute;inset:0;min-height:0;justify-content:center;align-items:center;text-align:center;overflow:hidden;gap:1.2rem}
+.stairs.deck h3{font-size:clamp(36px,7vw,96px)}
+.stairs.deck p{font-size:clamp(1.1rem,2vw,1.5rem);max-width:32ch}
+.stairs.deck .ico.big{width:72px;height:72px}
+.stairs.deck .scard::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(transparent 30%,rgba(255,226,160,.75) 50%,transparent 70%) no-repeat;background-size:100% 300%;background-position:0 var(--shine,0%);mix-blend-mode:overlay}
+.stairs .s2{background:#fff3d6}.stairs .s3{background:var(--accent);color:var(--on-accent)}.stairs .s3 p,.stairs .s3 .ico.big{color:inherit}
+
+/* ===== V5: cream white + warm white light ===== */
+:root,:root[data-theme="forest"]{--bg:#FBF7EE;--bg-2:#F5EFE1;--card:#FFFCF5;--title:#C8961E;--glow:rgba(255,214,150,.55)}
+.fx-warm{z-index:45;mix-blend-mode:soft-light;background:
+  radial-gradient(60% 55% at 12% -5%,rgba(255,214,150,1),transparent 70%),
+  radial-gradient(50% 60% at 100% 30%,rgba(255,236,200,.9),transparent 70%),
+  radial-gradient(70% 45% at 50% 108%,rgba(255,200,130,.7),transparent 70%)}
+
+/* flat 2D gold name, full screen */
+.hero-title{top:0;bottom:0;display:flex;align-items:center;justify-content:center;text-shadow:none;color:#C8961E}
+.hero-title .ht{transform-origin:50% 50%;color:#C8961E}
+.hero-sri{text-shadow:none}
+.finale{background:transparent}
+
+/* hero = transparent liquid white glass */
+.hero{background:rgba(255,253,248,.28);-webkit-backdrop-filter:blur(8px) saturate(1.25);backdrop-filter:blur(8px) saturate(1.25)}
+.liquid-glass{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:0}
+.liquid-glass i{position:absolute;width:55vmax;height:55vmax;left:-12vmax;top:-15vmax;
+  background:radial-gradient(circle at 40% 35%,rgba(255,255,255,.95),rgba(255,250,238,.45) 45%,transparent 70%);
+  filter:blur(28px);border-radius:42% 58% 63% 37%/45% 40% 60% 55%;animation:flow 13s ease-in-out infinite alternate}
+.liquid-glass i:nth-child(2){left:55vw;top:-10vmax;animation-duration:17s;animation-delay:-5s}
+.liquid-glass i:nth-child(3){left:8vw;top:48vh;animation-duration:15s;animation-delay:-9s}
+.liquid-glass i:nth-child(4){left:52vw;top:42vh;animation-duration:11s;animation-delay:-3s}
+@keyframes flow{50%{border-radius:60% 40% 35% 65%/58% 62% 38% 42%;translate:14vw 8vh;scale:1.2}
+  100%{border-radius:36% 64% 52% 48%/40% 55% 45% 60%;translate:-8vw 14vh;scale:.85;rotate:70deg}}
+
+/* explore: sections become 3D pages in depth */
+.explore #site{overflow:visible}
+.explore .stage{position:fixed;inset:0;perspective:1200px;perspective-origin:50% 45%;overflow:hidden}
+.explore .stage>section{position:absolute;inset:0;margin:0;padding:0;min-height:0;height:100%;overflow:hidden;backface-visibility:hidden}
+.explore .stage>section>.page-in{min-height:100%;display:flex;flex-direction:column;justify-content:center;padding:96px 0 40px}
+.explore .stage>.finale>.page-in{justify-content:flex-end;padding-bottom:0;height:100%}
+.explore .stage>section:not(.hero){background:linear-gradient(160deg,#FFFEFA,#FBF6EA 60%,#F6EEDC);border-radius:30px;
+  box-shadow:0 50px 100px -30px rgba(120,85,30,.35),inset 0 0 0 2px rgba(200,150,30,.35),inset 0 30px 70px -40px rgba(255,210,140,.8)}
+.explore .hero-inner{min-height:0}
+.explore .h2{font-size:clamp(44px,min(8vw,13vh),120px);margin-bottom:24px}
+.explore .tech-grid.deck{padding-top:50px}
+.explore .tech-grid.deck .tcard{min-height:min(340px,48svh)}
+.explore .stairs.deck{height:min(440px,52svh)}
