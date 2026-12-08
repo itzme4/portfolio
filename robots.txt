@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bhathvik-sri-kommuri.pages.dev/sitemap.xml

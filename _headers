@@ -1,0 +1,17 @@
+# Cloudflare Pages custom headers (static assets only)
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+
+# fonts never change: cache for a year
+/assets/fonts/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# images keep their file names, so cache for a day
+/assets/*.webp
+  Cache-Control: public, max-age=86400
+/assets/*.jpg
+  Cache-Control: public, max-age=86400
+/assets/*.png
+  Cache-Control: public, max-age=86400

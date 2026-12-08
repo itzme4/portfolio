@@ -64,3 +64,7 @@
 .explore .tech-grid.deck{padding-top:50px}
 .explore .tech-grid.deck .tcard{min-height:min(340px,48svh)}
 .explore .stairs.deck{height:min(440px,52svh)}
+
+/* V7 SEO: small crawlable link under projects */
+.hint-link{margin-top:10px}
+.hint-link a{color:var(--accent-text);text-underline-offset:4px}
