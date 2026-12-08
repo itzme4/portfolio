@@ -8,7 +8,8 @@ window.PROJECTS = [
     cover: { type: "img", src: "assets/ai-ecosystem-cover.webp", alt: "AI Ecosystem prototype: a black box with two blue LCD screens reading 'Hello Ironman! Jarvis Ready!'" },
     badge: "Hackathon runner-up",
     demos: [
-      { src: "assets/ai-ecosystem-cover.webp", alt: "AI Ecosystem prototype with two LCD screens", caption: "The prototype" }
+      { src: "assets/ai-ecosystem-cover.webp", alt: "AI Ecosystem prototype with two LCD screens", caption: "The prototype" },
+      { src: "assets/ai-ecosystem-prototype.png", alt: "Compact AI Ecosystem hardware prototype displaying greeting, time and date", caption: "First working prototype" }
     ],
     sections: [
       {
@@ -26,8 +27,7 @@ window.PROJECTS = [
           "Everything stays on the local network. Outside the house, a link accessible only to the user opens it.",
           "It connects every electronic device in the home."
         ]
-      },
-      { h: "Prototype", p: "The first working prototype has just been built: a compact box with two LCD displays that greets the user and shows the live time and date." }
+      }
     ],
     links: []
   },
